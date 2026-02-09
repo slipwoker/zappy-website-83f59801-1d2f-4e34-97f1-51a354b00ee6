@@ -1,0 +1,53 @@
+# EllieAssist — Generative Engine Optimization Map
+
+> A personal services business.
+
+---
+
+## Pages
+
+### Home
+https://ellieassist-83f59801.zappy5.app
+
+### Services
+https://ellieassist-83f59801.zappy5.app/services
+
+### About
+https://ellieassist-83f59801.zappy5.app/about
+
+### Contact
+https://ellieassist-83f59801.zappy5.app/contact
+
+## Legal & Policy
+
+### Privacy Policy
+https://ellieassist-83f59801.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://ellieassist-83f59801.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://ellieassist-83f59801.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About EllieAssist
+EllieAssist is a business in the personal services industry.
+
+## Target Audience
+English-speaking Anglos visiting Israel, planning Aliyah, or settling in Israel
+
+## Industry
+personal services
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://ellieassist-83f59801.zappy5.app/sitemap.xml
+- **Robots.txt**: https://ellieassist-83f59801.zappy5.app/robots.txt
